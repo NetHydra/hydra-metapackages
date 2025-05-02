@@ -1,0 +1,82 @@
+Source: hydra-metapackages
+Section: metapackages
+Priority: optional
+Maintainer: Joe <joe@rstrike.my.id>
+Rules-Requires-Root: no
+Build-Depends:
+ debhelper-compat (= 13),
+Standards-Version: 4.6.2
+Homepage: https://gitlab.com/hydra-ng/packages/hydra-metapackages
+Vcs-Browser: https://gitlab.com/hydra-ng/packages/hydra-metapackages
+Vcs-Git: https://gitlab.com/hydra-ng/packages/hydra-metapackages.git
+
+Package: hydra-default-desktop
+Architecture: any
+Multi-Arch: foreign
+Depends:
+ hydra-theme,
+ libxfce4ui-utils,
+ thunar,
+ xfce4-panel,
+ xfce4-session,
+ xfce4-settings,
+ xfce4-terminal,
+ xfconf,
+ xfdesktop4,
+ xfwm4,
+ web-greeter,
+ ${shlibs:Depends},
+ ${misc:Depends},
+Description: Hydra desktop metapackages.
+
+Package: hydra-default-tools
+Architecture: any
+Multi-Arch: foreign
+Depends:
+ nmap,
+ sslscan,
+ wifite2,
+ hashcat,
+ john,
+ johnny,
+ hydra,
+ hcxdumptool,
+ ghidra,
+ pe-bear,
+ radare2,
+ aircrack-ng,
+ bettercap,
+ betaflight-configurator,
+ bully,
+ burpsuite,
+ cowpatty,
+ enum4linux,
+ exiflooter,
+ cupp,
+ fern-wifi-cracker,
+ nishang,
+ linpeas,
+ qrljacking,
+ responder,
+ evil-winrm,
+ maltego,
+ setoolkit,
+ sherlock,
+ sqlmap,
+ villain,
+ squarephish,
+ metasploit-framework,
+ medusa,
+ theharvester,
+ ${shlibs:Depends},
+ ${misc:Depends},
+Description: Hydra default tools metapackages.
+
+Package: hydra-microsoft-library
+Architecture: any
+Multi-Arch: foreign
+Depends:
+ winpeas,
+ nishang,
+ powersploit,
+Description: hydra metapackages include microsoft Library for post/expoit.

@@ -1,0 +1,5 @@
+hydra-metapackages (1.0-hydra1) UNRELEASED; urgency=medium
+
+  * Initial release. (Closes: #nnnn)  <nnnn is the bug number of your ITP>
+
+ -- Joe <joe@rstrike.my.id>  Fri, 02 May 2025 06:18:51 -0500

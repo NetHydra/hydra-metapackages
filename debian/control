@@ -1,4 +1,4 @@
-Source: hydra-metapackages
+Source: hydrapwk-metapackages
 Section: metapackages
 Priority: optional
 Maintainer: Joe <joe@rstrike.my.id>
@@ -6,15 +6,14 @@ Rules-Requires-Root: no
 Build-Depends:
  debhelper-compat (= 13),
 Standards-Version: 4.6.2
-Homepage: https://gitlab.com/hydra-ng/packages/hydra-metapackages
-Vcs-Browser: https://gitlab.com/hydra-ng/packages/hydra-metapackages
-Vcs-Git: https://gitlab.com/hydra-ng/packages/hydra-metapackages.git
+Homepage: https://gitlab.com/hydrapwk/packages/hydrapwk-metapackages
+Vcs-Browser: https://gitlab.com/hydrapwk/packages/hydrapwk-metapackages
+Vcs-Git: https://gitlab.com/hydrapwk/packages/hydrapwk-metapackages.git
 
-Package: hydra-default-desktop
+Package: hydrapwk-default-desktop
 Architecture: any
 Multi-Arch: foreign
 Depends:
- hydra-theme,
  libxfce4ui-utils,
  thunar,
  xfce4-panel,
@@ -24,12 +23,13 @@ Depends:
  xfconf,
  xfdesktop4,
  xfwm4,
- web-greeter,
+ hydrapwk-themes,
+ hydrapwk-wallpapers,
  ${shlibs:Depends},
  ${misc:Depends},
 Description: Hydra desktop metapackages.
 
-Package: hydra-default-tools
+Package: hydrapwk-default-tools
 Architecture: any
 Multi-Arch: foreign
 Depends:
@@ -72,7 +72,7 @@ Depends:
  ${misc:Depends},
 Description: Hydra default tools metapackages.
 
-Package: hydra-microsoft-library
+Package: hydrapwk-microsoft-library
 Architecture: any
 Multi-Arch: foreign
 Depends:

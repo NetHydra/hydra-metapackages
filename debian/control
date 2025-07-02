@@ -72,7 +72,6 @@ Depends:
  can-utils,
  volatility3,
  invoke-obfuscation,
- savvycan,
  powersploit,
  ufonet,
  afl++,

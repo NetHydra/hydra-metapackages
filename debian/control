@@ -131,7 +131,9 @@ Depends:
  sipvicious,
  udptunnel,
  xprobe,
- yersinia,    
+ yersinia,
+ slowhttptest,
+ dns2tcp,
  ${shlibs:Depends},
  ${misc:Depends},
 Description: Hydra default tools metapackages.

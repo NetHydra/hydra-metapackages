@@ -146,3 +146,11 @@ Depends:
  nishang,
  powersploit,
 Description: hydra metapackages include microsoft Library for post/expoit.
+
+Package: hydrapwk-defaults
+Architecture: any
+Multi-Arch: foreign
+Depends:
+ hydrapwk-default-desktop,
+ hydrapwk-default-tools,
+Description: hydrapwk default packages

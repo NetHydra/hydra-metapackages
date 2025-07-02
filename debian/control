@@ -153,4 +153,5 @@ Multi-Arch: foreign
 Depends:
  hydrapwk-default-desktop,
  hydrapwk-default-tools,
+ hydrapwk-system-unit,
 Description: hydrapwk default packages

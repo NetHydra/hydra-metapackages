@@ -83,7 +83,6 @@ Depends:
  btscanner,
  clang,
  dmitry,
- dns2tpc,
  dnsenum,
  dsniff,
  dnsmap,

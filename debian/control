@@ -68,7 +68,6 @@ Depends:
  squarephish,
  metasploit-framework,
  medusa,
- theharvester,
  can-utils,
  volatility3,
  invoke-obfuscation,

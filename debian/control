@@ -27,8 +27,12 @@ Depends:
  hydrapwk-wallpapers,
  desktop-base,
  hydrapwk-menus,
+ xfce4-whiskermenu-plugin,
+ xfce4-cpugraph-plugin,
+ xfce4-power-manager,
  ${shlibs:Depends},
  ${misc:Depends},
+Recommends: lightdm, lightdm-gtk-greeter
 Description: Hydra desktop metapackages.
 
 Package: hydrapwk-default-tools

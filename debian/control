@@ -92,7 +92,6 @@ Depends:
  dnsmap,
  thc-ipv6,
  ettercap-graphical,
- johnny,
  guymager,
  python3-impacket,
  lynis,

@@ -126,7 +126,6 @@ Depends:
  socat,
  tcpdump,
  tshark,
- sslyze,
  stunnel4,
  sipvicious,
  udptunnel,

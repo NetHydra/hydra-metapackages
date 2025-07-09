@@ -30,6 +30,7 @@ Depends:
  xfce4-whiskermenu-plugin,
  xfce4-cpugraph-plugin,
  xfce4-power-manager,
+ xfce4-power-manager-plugins,
  ${shlibs:Depends},
  ${misc:Depends},
 Recommends: lightdm, lightdm-gtk-greeter
@@ -61,7 +62,6 @@ Depends:
  fern-wifi-cracker,
  nishang,
  linpeas,
- qrljacking,
  responder,
  evil-winrm,
  maltego,
@@ -133,6 +133,7 @@ Depends:
  yersinia,
  slowhttptest,
  dns2tcp,
+ wireshark,
  ${shlibs:Depends},
  ${misc:Depends},
 Description: Hydra default tools metapackages.

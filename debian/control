@@ -134,6 +134,7 @@ Depends:
  slowhttptest,
  dns2tcp,
  wireshark,
+ pciutils,
  ${shlibs:Depends},
  ${misc:Depends},
 Description: Hydra default tools metapackages.

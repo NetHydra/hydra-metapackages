@@ -33,7 +33,7 @@ Depends:
  xfce4-power-manager-plugins,
  ${shlibs:Depends},
  ${misc:Depends},
-Recommends: lightdm, lightdm-gtk-greeter
+Recommends: lightdm, lightdm-gtk-greeter, pulseaudio
 Description: Hydra desktop metapackages.
 
 Package: hydrapwk-default-tools

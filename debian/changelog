@@ -1,3 +1,11 @@
+hydrapwk-metapackages (1.4-hydrapwk1) RELEASED; urgency=medium
+
+  * Updating metapackages.
+  - hydrapwk-default-tool.
+  - dum1090-fa
+
+ -- Joe <joe@rstrike.my.id>  Tue, 22 Jul 2025 19:10:00 +0700
+
 hydrapwk-metapackages (1.3-hydrapwk1) RELEASED; urgency=medium
 
   * Updating metapackages.

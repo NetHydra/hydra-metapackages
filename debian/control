@@ -140,6 +140,7 @@ Depends:
  openxc-vehicle-simulator,
  mil-std-1553-bus-analyzer,
  pciutils,
+ dump1090-fa,
  ${shlibs:Depends},
  ${misc:Depends},
 Description: Hydra default tools metapackages.

@@ -11,7 +11,7 @@ Vcs-Browser: https://gitlab.com/hydrapwk/packages/hydrapwk-metapackages
 Vcs-Git: https://gitlab.com/hydrapwk/packages/hydrapwk-metapackages.git
 
 Package: hydrapwk-default-desktop
-Architecture: any
+Architecture: all
 Multi-Arch: foreign
 Depends:
  libxfce4ui-utils,
@@ -37,7 +37,7 @@ Recommends: lightdm, lightdm-gtk-greeter, pulseaudio
 Description: Hydra desktop metapackages.
 
 Package: hydrapwk-default-tools
-Architecture: any
+Architecture: all
 Multi-Arch: foreign
 Depends:
  apktool,
@@ -146,7 +146,7 @@ Depends:
 Description: Hydra default tools metapackages.
 
 Package: hydrapwk-microsoft-library
-Architecture: any
+Architecture: all
 Multi-Arch: foreign
 Depends:
  winpeas,
@@ -155,7 +155,7 @@ Depends:
 Description: hydra metapackages include microsoft Library for post/expoit.
 
 Package: hydrapwk-defaults
-Architecture: any
+Architecture: all
 Multi-Arch: foreign
 Depends:
  hydrapwk-default-desktop,

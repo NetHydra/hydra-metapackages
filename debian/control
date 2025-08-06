@@ -59,7 +59,6 @@ Depends:
  enum4linux,
  exiflooter,
  cupp,
- fern-wifi-cracker,
  nishang,
  linpeas,
  responder,

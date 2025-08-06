@@ -162,3 +162,16 @@ Depends:
  hydrapwk-default-tools,
  hydrapwk-system-unit,
 Description: hydrapwk default packages
+
+Package: hydrapwk-utilities
+Architecture: all
+Multi-Arch: foreign
+Depends:
+ libusb-1.0-0,
+ mtp-tools,
+ gvfs-backends,
+ gvfs-fuse,
+ gvfs,
+ udisks2,
+ ntfs-3g
+Description: hydrapwk utilities collections

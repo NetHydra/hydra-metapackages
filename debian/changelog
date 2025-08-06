@@ -1,3 +1,10 @@
+hydrapwk-metapackages (1.5-hydrapwk1) RELEASED; urgency=medium
+
+  * Updating metapackages.
+  - Adding hydrapwk-utilities metapackages from https://github.com/hydrapwk/hydrapwk/issues/5 - https://github.com/hydrapwk/hydrapwk/issues/3
+
+ -- Joe <joe@rstrike.my.id>  Wed, 06 Aug 2025 20:02:00 +0700
+
 hydrapwk-metapackages (1.4-hydrapwk1) RELEASED; urgency=medium
 
   * Updating metapackages.

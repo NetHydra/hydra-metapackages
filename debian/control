@@ -112,7 +112,7 @@ Depends:
  putty,
  pwncat,
  reaver,
- routersploit,
+ hackrf-host,
  sbd,
  sippts,
  ssldump,

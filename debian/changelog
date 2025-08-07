@@ -1,3 +1,10 @@
+hydrapwk-metapackages (1.6-hydrapwk1) RELEASED; urgency=medium
+
+  * Adding new dep
+  * drop routersploit
+
+ -- Joe <joe@rstrike.my.id>  Wed, 07 Aug 2025 23:17:00 +0700
+
 hydrapwk-metapackages (1.5-hydrapwk1) RELEASED; urgency=medium
 
   * Updating metapackages.

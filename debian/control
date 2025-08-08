@@ -41,6 +41,7 @@ Architecture: all
 Multi-Arch: foreign
 Depends:
  apktool,
+ seclists,
  nmap,
  sslscan,
  wifite2,
@@ -115,8 +116,6 @@ Depends:
  hackrf-host,
  sbd,
  sippts,
- ssldump,
- sslscan,
  sonic-visualiser,
  socat,
  tcpdump,

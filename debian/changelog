@@ -1,3 +1,9 @@
+hydrapwk-metapackages (1.7+hydrapwk1) RELEASED; urgency=medium
+
+  * separate hydrapwk-default-tools from hydrapwk-defaults
+
+ -- Joe <joe@rstrike.my.id>  Wed, 27 Aug 2025 18:54:00 +0700
+
 hydrapwk-metapackages (1.6-hydrapwk1) RELEASED; urgency=medium
 
   * Adding new dep

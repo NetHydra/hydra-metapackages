@@ -86,7 +86,6 @@ Depends:
  binwalk,
  btscanner,
  clang,
- dmitry,
  dsniff,
  thc-ipv6,
  ettercap-graphical,
@@ -137,6 +136,7 @@ Depends:
  mil-std-1553-bus-analyzer,
  pciutils,
  dump1090-fa,
+ netexec,
  ${shlibs:Depends},
  ${misc:Depends},
 Description: Hydra default tools metapackages.
@@ -155,7 +155,6 @@ Architecture: all
 Multi-Arch: foreign
 Depends:
  hydrapwk-default-desktop,
- hydrapwk-default-tools,
  hydrapwk-system-unit,
 Description: hydrapwk default packages
 

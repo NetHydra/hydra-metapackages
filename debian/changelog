@@ -1,3 +1,11 @@
+hydrapwk-metapackages (1.8+hydrapwk1) yellowdog; urgency=medium
+
+  * Adding new depends on hydrapwk-utilities
+  - ntpsec-ntpdate
+  - systemd-timesyncd [fixing clock not automatically sync]
+
+ -- Joe <joe@rstrike.my.id>  Thu, 02 Oct 2025 21:14:00 +0700
+
 hydrapwk-metapackages (1.7+hydrapwk1) RELEASED; urgency=medium
 
   * separate hydrapwk-default-tools from hydrapwk-defaults

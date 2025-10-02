@@ -162,6 +162,8 @@ Package: hydrapwk-utilities
 Architecture: all
 Multi-Arch: foreign
 Depends:
+ ntpsec-ntpdate,
+ systemd-timesyncd,
  libusb-1.0-0,
  mtp-tools,
  gvfs-backends,

@@ -170,5 +170,6 @@ Depends:
  gvfs-fuse,
  gvfs,
  udisks2,
- ntfs-3g
+ ntfs-3g,
+ hydrapwk-helper
 Description: hydrapwk utilities collections

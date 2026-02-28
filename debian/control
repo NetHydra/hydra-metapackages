@@ -1,4 +1,4 @@
-Source: hydrapwk-metapackages
+Source: nethydra-metapackages
 Section: metapackages
 Priority: optional
 Maintainer: Joe <joe@rstrike.my.id>
@@ -10,7 +10,7 @@ Homepage: https://gitlab.com/hydrapwk/packages/hydrapwk-metapackages
 Vcs-Browser: https://gitlab.com/hydrapwk/packages/hydrapwk-metapackages
 Vcs-Git: https://gitlab.com/hydrapwk/packages/hydrapwk-metapackages.git
 
-Package: hydrapwk-default-desktop
+Package: nethydra-default-desktop
 Architecture: all
 Multi-Arch: foreign
 Depends:
@@ -23,10 +23,10 @@ Depends:
  xfconf,
  xfdesktop4,
  xfwm4,
- hydrapwk-themes,
- hydrapwk-wallpapers,
+ nethydra-themes,
+ nethydra-wallpapers,
  desktop-base,
- hydrapwk-menus,
+ nethydra-menus,
  xfce4-whiskermenu-plugin,
  xfce4-cpugraph-plugin,
  xfce4-power-manager,
@@ -34,7 +34,33 @@ Depends:
  ${shlibs:Depends},
  ${misc:Depends},
 Recommends: lightdm, lightdm-gtk-greeter, pulseaudio
-Description: Hydra desktop metapackages.
+Description: NetHydra desktop metapackages.
+
+Package: netopsy-default-desktop
+Architecture: all
+Multi-Arch: foreign
+Depends:
+ libxfce4ui-utils,
+ thunar,
+ xfce4-panel,
+ xfce4-session,
+ xfce4-settings,
+ xfce4-terminal,
+ xfconf,
+ xfdesktop4,
+ xfwm4,
+ netopsy-themes,
+ netopsy-wallpapers,
+ desktop-base,
+ netopsy-menus,
+ xfce4-whiskermenu-plugin,
+ xfce4-cpugraph-plugin,
+ xfce4-power-manager,
+ xfce4-power-manager-plugins,
+ ${shlibs:Depends},
+ ${misc:Depends},
+Recommends: lightdm, lightdm-gtk-greeter, pulseaudio
+Description: NetHydra desktop metapackages.
 
 Package: hydrapwk-default-tools
 Architecture: all
@@ -141,7 +167,7 @@ Depends:
  ${misc:Depends},
 Description: Hydra default tools metapackages.
 
-Package: hydrapwk-microsoft-library
+Package: nethydra-microsoft-library
 Architecture: all
 Multi-Arch: foreign
 Depends:
@@ -150,15 +176,7 @@ Depends:
  powersploit,
 Description: hydra metapackages include microsoft Library for post/expoit.
 
-Package: hydrapwk-defaults
-Architecture: all
-Multi-Arch: foreign
-Depends:
- hydrapwk-default-desktop,
- hydrapwk-system-unit,
-Description: hydrapwk default packages
-
-Package: hydrapwk-utilities
+Package: nethydra-utilities
 Architecture: all
 Multi-Arch: foreign
 Depends:
@@ -172,4 +190,4 @@ Depends:
  udisks2,
  ntfs-3g,
  hydrapwk-helper
-Description: hydrapwk utilities collections
+Description: nethydra utilities collections

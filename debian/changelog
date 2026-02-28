@@ -1,3 +1,9 @@
+nethydra-metapackages (1.9+nethydra1) sana; urgency=medium
+
+  * Renaming HydraPWK to NetHydra
+
+ -- Joe <joe@rstrike.my.id>  Sat, 28 Feb 2026 07:43:00 +0700
+
 hydrapwk-metapackages (1.8+hydrapwk1) yellowdog; urgency=medium
 
   * Adding new depends on hydrapwk-utilities
